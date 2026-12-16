@@ -30,6 +30,7 @@ import { TenantSelectorComponent } from '../shared/tenant-selector/tenant-select
 import { LoginFormComponent } from './login-form/login-form.component';
 import { ResetPasswordComponent } from './reset-password/reset-password.component';
 import { TwoFactorAuthenticationComponent } from './two-factor-authentication/two-factor-authentication.component';
+import { MatTooltip } from '@angular/material/tooltip';
 import { MatMenuTrigger, MatMenu, MatMenuItem } from '@angular/material/menu';
 import { FaIconComponent } from '@fortawesome/angular-fontawesome';
 import { STANDALONE_SHARED_IMPORTS } from 'app/standalone-shared.module';
@@ -58,6 +59,7 @@ import { sanitizeReturnUrl } from '../core/utils/return-url.utils';
     FaIconComponent,
     MatMenu,
     MatMenuItem,
+    MatTooltip,
     M3IconComponent,
     ConnectionCardComponent
   ],
